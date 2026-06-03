@@ -1,0 +1,7 @@
+def calculate_final_price(price,discount,shipping_fee):
+    total = price - (price * discount) + shipping_fee
+    return total
+# Đơn hàng mua áo thun: Giá 100000, giảm giá 10% (0.1), phí ship 15000
+order_total = calculate_final_price(100000, 0.1, 15000)
+final_payment = order_total + 5000
+print(f"Khách hàng cần thanh toán: {final_payment} ")
